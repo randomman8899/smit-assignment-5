@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: #1d3557 !important;
+    .navbar-brand{
+        color: white !important;
+    }
+}
+
+footer{
+    background-color: #1d3557 !important;
+    color: white;
+    text-align: center;
+}
